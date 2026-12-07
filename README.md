@@ -1,0 +1,1 @@
+Bu çalışmada, Wireshark kullanılarak 192.168.1.1 kaynak IP adresinden 192.168.1.171 hedef IP adresine gönderilen ICMP Echo Request paketleri incelenmiştir. Paketlerin boyutu, TTL değeri ve gönderim aralıkları analiz edilmiştir. Yakalanan ağ trafiğinde isteklere karşılık gelen Echo Reply paketlerinin bulunmadığı gözlemlenmiştir.
